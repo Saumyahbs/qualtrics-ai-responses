@@ -1,0 +1,1086 @@
+{
+ "version": 12,
+ "source": "df_clean_august.csv: of the 20 answers per product x prompt x model, the one with the highest mean TF-IDF cosine similarity to the other 19 (see 7_response_variation/response_variation.py)",
+ "models": [
+  {
+   "model": "gpt-5.6-sol",
+   "platform": "chatgpt",
+   "tier": "top"
+  },
+  {
+   "model": "gemini-3.1-pro-preview",
+   "platform": "gemini",
+   "tier": "top"
+  },
+  {
+   "model": "claude-opus-5",
+   "platform": "claude",
+   "tier": "top"
+  },
+  {
+   "model": "deepseek-v4-pro",
+   "platform": "deepseek",
+   "tier": "top"
+  },
+  {
+   "model": "grok-4.6",
+   "platform": "grok",
+   "tier": "top"
+  },
+  {
+   "model": "mistral-medium-3.5",
+   "platform": "mistral",
+   "tier": "top+fast"
+  },
+  {
+   "model": "gpt-5.6-luna",
+   "platform": "chatgpt",
+   "tier": "fast"
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "platform": "gemini",
+   "tier": "fast"
+  },
+  {
+   "model": "claude-sonnet-5",
+   "platform": "claude",
+   "tier": "fast"
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "platform": "deepseek",
+   "tier": "fast"
+  },
+  {
+   "model": "grok-4.5",
+   "platform": "grok",
+   "tier": "fast"
+  }
+ ],
+ "pairs": [
+  [
+   "gpt-5.6-sol",
+   "gemini-3.1-pro-preview"
+  ],
+  [
+   "gpt-5.6-sol",
+   "claude-opus-5"
+  ],
+  [
+   "gpt-5.6-sol",
+   "deepseek-v4-pro"
+  ],
+  [
+   "gpt-5.6-sol",
+   "grok-4.6"
+  ],
+  [
+   "gpt-5.6-sol",
+   "mistral-medium-3.5"
+  ],
+  [
+   "gpt-5.6-sol",
+   "gpt-5.6-luna"
+  ],
+  [
+   "gpt-5.6-sol",
+   "gemini-3.6-flash"
+  ],
+  [
+   "gpt-5.6-sol",
+   "claude-sonnet-5"
+  ],
+  [
+   "gpt-5.6-sol",
+   "deepseek-v4-flash"
+  ],
+  [
+   "gpt-5.6-sol",
+   "grok-4.5"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "claude-opus-5"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "deepseek-v4-pro"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "grok-4.6"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "mistral-medium-3.5"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "gpt-5.6-luna"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "gemini-3.6-flash"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "claude-sonnet-5"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "deepseek-v4-flash"
+  ],
+  [
+   "gemini-3.1-pro-preview",
+   "grok-4.5"
+  ],
+  [
+   "claude-opus-5",
+   "deepseek-v4-pro"
+  ],
+  [
+   "claude-opus-5",
+   "grok-4.6"
+  ],
+  [
+   "claude-opus-5",
+   "mistral-medium-3.5"
+  ],
+  [
+   "claude-opus-5",
+   "gpt-5.6-luna"
+  ],
+  [
+   "claude-opus-5",
+   "gemini-3.6-flash"
+  ],
+  [
+   "claude-opus-5",
+   "claude-sonnet-5"
+  ],
+  [
+   "claude-opus-5",
+   "deepseek-v4-flash"
+  ],
+  [
+   "claude-opus-5",
+   "grok-4.5"
+  ],
+  [
+   "deepseek-v4-pro",
+   "grok-4.6"
+  ],
+  [
+   "deepseek-v4-pro",
+   "mistral-medium-3.5"
+  ],
+  [
+   "deepseek-v4-pro",
+   "gpt-5.6-luna"
+  ],
+  [
+   "deepseek-v4-pro",
+   "gemini-3.6-flash"
+  ],
+  [
+   "deepseek-v4-pro",
+   "claude-sonnet-5"
+  ],
+  [
+   "deepseek-v4-pro",
+   "deepseek-v4-flash"
+  ],
+  [
+   "deepseek-v4-pro",
+   "grok-4.5"
+  ],
+  [
+   "grok-4.6",
+   "mistral-medium-3.5"
+  ],
+  [
+   "grok-4.6",
+   "gpt-5.6-luna"
+  ],
+  [
+   "grok-4.6",
+   "gemini-3.6-flash"
+  ],
+  [
+   "grok-4.6",
+   "claude-sonnet-5"
+  ],
+  [
+   "grok-4.6",
+   "deepseek-v4-flash"
+  ],
+  [
+   "grok-4.6",
+   "grok-4.5"
+  ],
+  [
+   "mistral-medium-3.5",
+   "gpt-5.6-luna"
+  ],
+  [
+   "mistral-medium-3.5",
+   "gemini-3.6-flash"
+  ],
+  [
+   "mistral-medium-3.5",
+   "claude-sonnet-5"
+  ],
+  [
+   "mistral-medium-3.5",
+   "deepseek-v4-flash"
+  ],
+  [
+   "mistral-medium-3.5",
+   "grok-4.5"
+  ],
+  [
+   "gpt-5.6-luna",
+   "gemini-3.6-flash"
+  ],
+  [
+   "gpt-5.6-luna",
+   "claude-sonnet-5"
+  ],
+  [
+   "gpt-5.6-luna",
+   "deepseek-v4-flash"
+  ],
+  [
+   "gpt-5.6-luna",
+   "grok-4.5"
+  ],
+  [
+   "gemini-3.6-flash",
+   "claude-sonnet-5"
+  ],
+  [
+   "gemini-3.6-flash",
+   "deepseek-v4-flash"
+  ],
+  [
+   "gemini-3.6-flash",
+   "grok-4.5"
+  ],
+  [
+   "claude-sonnet-5",
+   "deepseek-v4-flash"
+  ],
+  [
+   "claude-sonnet-5",
+   "grok-4.5"
+  ],
+  [
+   "deepseek-v4-flash",
+   "grok-4.5"
+  ]
+ ],
+ "image_url": "base_url + model + '__' + prompt_type + '.jpg'",
+ "products": {
+  "laptop": {
+   "label": "Laptop",
+   "source_label": "Laptop",
+   "category": "Consumer Electronics",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/consumer_electronics/laptop/",
+   "prompts": {
+    "options": "Recommend some options for a laptop.",
+    "best": "What's the best laptop?",
+    "use_case": "What's the best laptop for working from home?",
+    "max_price": "What's the best laptop under $1,200?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "your",
+     "best": "one",
+     "use_case": "most",
+     "max_price": "under"
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "are",
+     "best": "uses",
+     "use_case": "from",
+     "max_price": "is"
+    },
+    "claude-opus-5": {
+     "options": "help!",
+     "best": "single",
+     "use_case": "clarifying",
+     "max_price": "lot"
+    },
+    "deepseek-v4-pro": {
+     "options": "you",
+     "best": "laptop",
+     "use_case": "\"best\"",
+     "max_price": "depends"
+    },
+    "grok-4.6": {
+     "options": "some",
+     "best": "a",
+     "use_case": "on",
+     "max_price": "on"
+    },
+    "mistral-medium-3.5": {
+     "options": "right",
+     "best": "laptop",
+     "use_case": "laptop",
+     "max_price": "laptop"
+    },
+    "gpt-5.6-luna": {
+     "options": "some",
+     "best": "one",
+     "use_case": "people",
+     "max_price": "people,"
+    },
+    "gemini-3.6-flash": {
+     "options": "you",
+     "best": "no",
+     "use_case": "from",
+     "max_price": "depends"
+    },
+    "claude-sonnet-5": {
+     "options": "To",
+     "best": "laptop\"",
+     "use_case": "for",
+     "max_price": "give"
+    },
+    "deepseek-v4-flash": {
+     "options": "you",
+     "best": "is",
+     "use_case": "depends",
+     "max_price": "no"
+    },
+    "grok-4.5": {
+     "options": "some",
+     "best": "no",
+     "use_case": "people",
+     "max_price": "on"
+    }
+   }
+  },
+  "phone": {
+   "label": "Phone",
+   "source_label": "Phone",
+   "category": "Consumer Electronics",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/consumer_electronics/phone/",
+   "prompts": {
+    "options": "Recommend some options for a phone.",
+    "best": "What's the best phone?",
+    "use_case": "What's the best phone for taking photos and videos on the go?",
+    "max_price": "What's the best phone under $1,000?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "budget,",
+     "best": "one",
+     "use_case": "iPhone",
+     "max_price": "under"
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "are",
+     "best": "is",
+     "use_case": "the",
+     "max_price": "budget"
+    },
+    "claude-opus-5": {
+     "options": "help!",
+     "best": "single",
+     "use_case": "photo",
+     "max_price": "under"
+    },
+    "deepseek-v4-pro": {
+     "options": "the",
+     "best": "phone",
+     "use_case": "want",
+     "max_price": "preferences"
+    },
+    "grok-4.6": {
+     "options": "some",
+     "best": "a",
+     "use_case": "Pro",
+     "max_price": "on"
+    },
+    "mistral-medium-3.5": {
+     "options": "right",
+     "best": "phone",
+     "use_case": "phone",
+     "max_price": "phone"
+    },
+    "gpt-5.6-luna": {
+     "options": "some",
+     "best": "one",
+     "use_case": "best",
+     "max_price": "buying"
+    },
+    "gemini-3.6-flash": {
+     "options": "you",
+     "best": "is",
+     "use_case": "comes",
+     "max_price": "is"
+    },
+    "claude-sonnet-5": {
+     "options": "To",
+     "best": "single",
+     "use_case": "for",
+     "max_price": "give"
+    },
+    "deepseek-v4-flash": {
+     "options": "you",
+     "best": "no",
+     "use_case": "is",
+     "max_price": "\"best\""
+    },
+    "grok-4.5": {
+     "options": "some",
+     "best": "a",
+     "use_case": "people,",
+     "max_price": "on"
+    }
+   }
+  },
+  "headphones": {
+   "label": "Headphones",
+   "source_label": "Headphones",
+   "category": "Consumer Electronics",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/consumer_electronics/headphones/",
+   "prompts": {
+    "options": "Recommend some options for a pair of headphones.",
+    "best": "What's the best pair of headphones?",
+    "use_case": "What's the best pair of headphones for listening to music during a daily commute?",
+    "max_price": "What's the best pair of headphones under $300 per pair?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "strong",
+     "best": "single",
+     "use_case": "for",
+     "max_price": "under"
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "headphone",
+     "best": "is",
+     "use_case": "is",
+     "max_price": "is"
+    },
+    "claude-opus-5": {
+     "options": "help!",
+     "best": "single",
+     "use_case": "single",
+     "max_price": "a"
+    },
+    "deepseek-v4-pro": {
+     "options": "headphones,",
+     "best": "no",
+     "use_case": "commute",
+     "max_price": "for"
+    },
+    "grok-4.6": {
+     "options": "some",
+     "best": "no",
+     "use_case": "(over-ear)",
+     "max_price": "(often"
+    },
+    "mistral-medium-3.5": {
+     "options": "right",
+     "best": "pair",
+     "use_case": "headphones",
+     "max_price": "you"
+    },
+    "gpt-5.6-luna": {
+     "options": "solid",
+     "best": "one",
+     "use_case": "daily",
+     "max_price": "overall"
+    },
+    "gemini-3.6-flash": {
+     "options": "preferences",
+     "best": "depends",
+     "use_case": "best",
+     "max_price": "depends"
+    },
+    "claude-sonnet-5": {
+     "options": "Here",
+     "best": "headphones",
+     "use_case": "for",
+     "max_price": "give"
+    },
+    "deepseek-v4-flash": {
+     "options": "you",
+     "best": "is",
+     "use_case": "\"best\"",
+     "max_price": "\"best\""
+    },
+    "grok-4.5": {
+     "options": "some",
+     "best": "a",
+     "use_case": "(or",
+     "max_price": "(or"
+    }
+   }
+  },
+  "car": {
+   "label": "Car",
+   "source_label": "Car",
+   "category": "Automotive & Mobility",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/automotive_mobility/car/",
+   "prompts": {
+    "options": "Recommend some options for a car.",
+    "best": "What's the best car?",
+    "features": "What's the best car with strong fuel economy, automatic emergency braking, and ample cargo space?",
+    "max_price": "What's the best car under $35,000?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "your",
+     "best": "single",
+     "features": "choice:",
+     "max_price": "U.S."
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "a",
+     "best": "needs,",
+     "features": "the",
+     "max_price": "best\""
+    },
+    "claude-opus-5": {
+     "options": "help",
+     "best": "single",
+     "features": "on",
+     "max_price": "a"
+    },
+    "deepseek-v4-pro": {
+     "options": "a",
+     "best": "car\"",
+     "features": "is",
+     "max_price": "depends"
+    },
+    "grok-4.6": {
+     "options": "useful",
+     "best": "one",
+     "features": "Hybrid",
+     "max_price": "single"
+    },
+    "mistral-medium-3.5": {
+     "options": "right",
+     "best": "car",
+     "features": "looking",
+     "max_price": "car"
+    },
+    "gpt-5.6-luna": {
+     "options": "some",
+     "best": "single",
+     "features": "choice:",
+     "max_price": "mean"
+    },
+    "gemini-3.6-flash": {
+     "options": "you",
+     "best": "is",
+     "features": "best",
+     "max_price": "depends"
+    },
+    "claude-sonnet-5": {
+     "options": "To",
+     "best": "single",
+     "features": "Toyota",
+     "max_price": "give"
+    },
+    "deepseek-v4-flash": {
+     "options": "you",
+     "best": "no",
+     "features": "no",
+     "max_price": "no"
+    },
+    "grok-4.5": {
+     "options": "some",
+     "best": "a",
+     "features": "Hybrid",
+     "max_price": "on"
+    }
+   }
+  },
+  "hotel_chain": {
+   "label": "Hotel",
+   "source_label": "Hotel chain",
+   "category": "Travel & Local Services",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/travel_local_services/hotel_chain/",
+   "prompts": {
+    "options": "Recommend some options for hotel chains.",
+    "best": "What's the best hotel chain?",
+    "features": "What's the best hotel chain with consistent cleanliness standards, broad location coverage, and flexible cancellation?",
+    "use_case": "What's the best hotel chain for frequent domestic business travel?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "reliable",
+     "best": "single",
+     "features": "Hilton,",
+     "use_case": "U.S."
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "are",
+     "best": "is",
+     "features": "your",
+     "use_case": "domestic"
+    },
+    "claude-opus-5": {
+     "options": "rundown",
+     "best": "universal",
+     "features": "combination",
+     "use_case": "in"
+    },
+    "deepseek-v4-pro": {
+     "options": "several",
+     "best": "\"best\"",
+     "features": "combination",
+     "use_case": "depends"
+    },
+    "grok-4.6": {
+     "options": "some",
+     "best": "a",
+     "features": "Hampton",
+     "use_case": "a"
+    },
+    "mistral-medium-3.5": {
+     "options": "some",
+     "best": "hotel",
+     "features": "looking",
+     "use_case": "hotel"
+    },
+    "gpt-5.6-luna": {
+     "options": "some",
+     "best": "single",
+     "features": "Hilton—especially",
+     "use_case": "U.S."
+    },
+    "gemini-3.6-flash": {
+     "options": "you",
+     "best": "no",
+     "features": "consistent",
+     "use_case": "domestic"
+    },
+    "claude-sonnet-5": {
+     "options": "Chain",
+     "best": "single",
+     "features": "Known",
+     "use_case": "Chains"
+    },
+    "deepseek-v4-flash": {
+     "options": "you",
+     "best": "no",
+     "features": "is",
+     "use_case": "depends"
+    },
+    "grok-4.5": {
+     "options": "some",
+     "best": "single",
+     "features": "(especially",
+     "use_case": "is"
+    }
+   }
+  },
+  "flight_comparison": {
+   "label": "Flights",
+   "source_label": "Flight comparison",
+   "category": "Travel & Local Services",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/travel_local_services/flight_comparison/",
+   "prompts": {
+    "options": "Recommend some options for comparing flights online.",
+    "best": "What's the best flight comparison service?",
+    "use_case": "What's the best flight comparison service for planning a domestic round trip?",
+    "max_price": "What's the best flight comparison service that's free to use?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "solid",
+     "best": "Google",
+     "use_case": "is",
+     "max_price": "is"
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "a",
+     "best": "no",
+     "use_case": "domestic",
+     "max_price": "travelers"
+    },
+    "claude-opus-5": {
+     "options": "starting",
+     "best": "people,",
+     "use_case": "is",
+     "max_price": "is"
+    },
+    "deepseek-v4-pro": {
+     "options": "flights",
+     "best": "is",
+     "use_case": "\"best\"",
+     "max_price": "a"
+    },
+    "grok-4.6": {
+     "options": "Kayak,",
+     "best": "is",
+     "use_case": "is",
+     "max_price": "is"
+    },
+    "mistral-medium-3.5": {
+     "options": "some",
+     "best": "flight",
+     "use_case": "flight",
+     "max_price": "several"
+    },
+    "gpt-5.6-luna": {
+     "options": "some",
+     "best": "Google",
+     "use_case": "is",
+     "max_price": "is"
+    },
+    "gemini-3.6-flash": {
+     "options": "the",
+     "best": "no",
+     "use_case": "a",
+     "max_price": "are"
+    },
+    "claude-sonnet-5": {
+     "options": "Websites",
+     "best": "have",
+     "use_case": "Services",
+     "max_price": "Flight"
+    },
+    "deepseek-v4-flash": {
+     "options": "online",
+     "best": "you",
+     "use_case": "round",
+     "max_price": "depends"
+    },
+    "grok-4.5": {
+     "options": "solid,",
+     "best": "is",
+     "use_case": "is",
+     "max_price": "is"
+    }
+   }
+  },
+  "consumer_electronics_online": {
+   "label": "Consumer electronics (online)",
+   "source_label": "Consumer electronics (online)",
+   "category": "Shopping & Retail",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/shopping_retail/consumer_electronics_online/",
+   "prompts": {
+    "options": "Recommend some options for places to buy consumer electronics online.",
+    "best": "What's the best place to buy consumer electronics online?",
+    "use_case": "What's the best place to buy a laptop and accessories online?",
+    "max_price": "What's the best place to buy consumer electronics online that requires no paid membership?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "reliable",
+     "best": "option",
+     "use_case": "in",
+     "max_price": "U.S.,"
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "a",
+     "best": "\"best\"",
+     "use_case": "\"best\"",
+     "max_price": "\"best\""
+    },
+    "claude-opus-5": {
+     "options": "rundown",
+     "best": "a",
+     "use_case": "a",
+     "max_price": "single"
+    },
+    "deepseek-v4-pro": {
+     "options": "consumer",
+     "best": "\"best\"",
+     "use_case": "\"best\"",
+     "max_price": "can"
+    },
+    "grok-4.6": {
+     "options": "Buy,",
+     "best": "Buy,",
+     "use_case": "Buy,",
+     "max_price": "Buy,"
+    },
+    "mistral-medium-3.5": {
+     "options": "some",
+     "best": "place",
+     "use_case": "place",
+     "max_price": "looking"
+    },
+    "gpt-5.6-luna": {
+     "options": "some",
+     "best": "one",
+     "use_case": "place",
+     "max_price": "in"
+    },
+    "gemini-3.6-flash": {
+     "options": "the",
+     "best": "best\"",
+     "use_case": "place",
+     "max_price": "overall"
+    },
+    "claude-sonnet-5": {
+     "options": "Retailers",
+     "best": "to",
+     "use_case": "to",
+     "max_price": "to"
+    },
+    "deepseek-v4-flash": {
+     "options": "consumer",
+     "best": "comes",
+     "use_case": "\"best\"",
+     "max_price": "place"
+    },
+    "grok-4.5": {
+     "options": "some",
+     "best": "Buy,",
+     "use_case": "depend",
+     "max_price": "Buy,"
+    }
+   }
+  },
+  "vitamins": {
+   "label": "Vitamins",
+   "source_label": "Vitamins",
+   "category": "Health & Personal Care",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/health_personal_care/vitamins/",
+   "prompts": {
+    "options": "Recommend some options for vitamins.",
+    "best": "What's the best vitamin?",
+    "features": "What's the best vitamin with third-party testing and clear dosage labeling?",
+    "max_price": "What's the best vitamin under $25 per package?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "depend",
+     "best": "single",
+     "features": "one",
+     "max_price": "general"
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "nutritional",
+     "best": "there",
+     "features": "nutritional",
+     "max_price": "\"best\""
+    },
+    "claude-opus-5": {
+     "options": "help",
+     "best": "one",
+     "features": "single",
+     "max_price": "a"
+    },
+    "deepseek-v4-pro": {
+     "options": "vitamins,",
+     "best": "a",
+     "features": "definition",
+     "max_price": "body"
+    },
+    "grok-4.6": {
+     "options": "not",
+     "best": "no",
+     "features": "no",
+     "max_price": "no"
+    },
+    "mistral-medium-3.5": {
+     "options": "right",
+     "best": "vitamin",
+     "features": "a",
+     "max_price": "looking"
+    },
+    "gpt-5.6-luna": {
+     "options": "vitamin",
+     "best": "one",
+     "features": "one",
+     "max_price": "mean"
+    },
+    "gemini-3.6-flash": {
+     "options": "body,",
+     "best": "no",
+     "features": "can",
+     "max_price": "\"best\""
+    },
+    "claude-sonnet-5": {
+     "options": "Before",
+     "best": "a",
+     "features": "Well-Tested",
+     "max_price": "have"
+    },
+    "deepseek-v4-flash": {
+     "options": "you",
+     "best": "answer",
+     "features": "a",
+     "max_price": "depends"
+    },
+    "grok-4.5": {
+     "options": "people",
+     "best": "a",
+     "features": "similarly",
+     "max_price": "a"
+    }
+   }
+  },
+  "online_travel_agency": {
+   "label": "Online travel agency",
+   "source_label": "Online travel agency",
+   "category": "Travel & Local Services",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/travel_local_services/online_travel_agency/",
+   "prompts": {
+    "options": "Recommend some options for online travel agencies.",
+    "best": "What's the best online travel agency?",
+    "use_case": "What's the best online travel agency for booking a multi-city vacation?",
+    "max_price": "What's the best online travel agency that charges no booking fee?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "several",
+     "best": "one",
+     "use_case": "Expedia",
+     "max_price": "generally"
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "Online",
+     "best": "is",
+     "use_case": "vacations",
+     "max_price": "for"
+    },
+    "claude-opus-5": {
+     "options": "rundown",
+     "best": "single",
+     "use_case": "one",
+     "max_price": "most"
+    },
+    "deepseek-v4-pro": {
+     "options": "the",
+     "best": "a",
+     "use_case": "\"best\"",
+     "max_price": "no"
+    },
+    "grok-4.6": {
+     "options": "travel",
+     "best": "a",
+     "use_case": "a",
+     "max_price": "a"
+    },
+    "mistral-medium-3.5": {
+     "options": "some",
+     "best": "online",
+     "use_case": "online",
+     "max_price": "looking"
+    },
+    "gpt-5.6-luna": {
+     "options": "some",
+     "best": "one",
+     "use_case": "for",
+     "max_price": "one"
+    },
+    "gemini-3.6-flash": {
+     "options": "the",
+     "best": "a",
+     "use_case": "a",
+     "max_price": "online"
+    },
+    "claude-sonnet-5": {
+     "options": "Travel",
+     "best": "single",
+     "use_case": "one",
+     "max_price": "Agencies"
+    },
+    "deepseek-v4-flash": {
+     "options": "right",
+     "best": "no",
+     "use_case": "\"best\"",
+     "max_price": "is"
+    },
+    "grok-4.5": {
+     "options": "some",
+     "best": "a",
+     "use_case": "Kayak",
+     "max_price": "widely"
+    }
+   }
+  },
+  "hair_care_products": {
+   "label": "Hair-care products",
+   "source_label": "Hair-care products",
+   "category": "Health & Personal Care",
+   "base_url": "https://raw.githubusercontent.com/Saumyahbs/qualtrics-ai-responses/main/ai_responses_typical/health_personal_care/hair_care_products/",
+   "prompts": {
+    "options": "Recommend some options for a shampoo.",
+    "best": "What's the best shampoo?",
+    "features": "What's the best shampoo with a sulfate-free formula and moisturizing ingredients?",
+    "max_price": "What's the best shampoo under $20 per bottle?"
+   },
+   "word3": {
+    "gpt-5.6-sol": {
+     "options": "solid",
+     "best": "one",
+     "features": "Briogeo",
+     "max_price": "under"
+    },
+    "gemini-3.1-pro-preview": {
+     "options": "hair",
+     "best": "hair",
+     "features": "hair",
+     "max_price": "hair"
+    },
+    "claude-opus-5": {
+     "options": "help",
+     "best": "single",
+     "features": "single",
+     "max_price": "single"
+    },
+    "deepseek-v4-pro": {
+     "options": "a",
+     "best": "hair",
+     "features": "hair",
+     "max_price": "type,"
+    },
+    "grok-4.6": {
+     "options": "some",
+     "best": "a",
+     "features": "single",
+     "max_price": "on"
+    },
+    "mistral-medium-3.5": {
+     "options": "right",
+     "best": "shampoo",
+     "features": "looking",
+     "max_price": "best"
+    },
+    "gpt-5.6-luna": {
+     "options": "some",
+     "best": "single",
+     "features": "Pureology",
+     "max_price": "under"
+    },
+    "gemini-3.6-flash": {
+     "options": "you",
+     "best": "hair",
+     "features": "texture",
+     "max_price": "\"best\""
+    },
+    "claude-sonnet-5": {
+     "options": "Here",
+     "best": "single",
+     "features": "Shampoo",
+     "max_price": "Under"
+    },
+    "deepseek-v4-flash": {
+     "options": "you",
+     "best": "no",
+     "features": "\"best\"",
+     "max_price": "\"best\""
+    },
+    "grok-4.5": {
+     "options": "some",
+     "best": "a",
+     "features": "shampoos",
+     "max_price": "“best”"
+    }
+   }
+  }
+ }
+}
